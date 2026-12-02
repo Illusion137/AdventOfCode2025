@@ -3,3 +3,4 @@ sample.txt
 .vscode
 build
 z3
+.DS_Store
